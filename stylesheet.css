@@ -1,3 +1,7 @@
+.publication-group { margin-block: 2rem 3.5rem; }
+.publication-group > h2 { font-size: clamp(1.4rem, 3vw, 2rem); margin-bottom: 1.25rem; }
+.paper-card.text-paper { grid-template-columns: 1fr; padding: clamp(1.25rem, 3vw, 2rem); }
+.text-paper .paper-copy { padding: 0; }
 @font-face {
   font-family: 'DM Sans';
   font-style: normal;
@@ -83,3 +87,43 @@ body{font-size:16px}.brand{font-size:15px;gap:10px}.brand-mark,footer .brand-mar
 @media(max-width:380px){.profile-card{grid-template-columns:95px minmax(0,1fr);gap:9px}.profile-copy h1{font-size:26px}.profile-caption{font-size:7px}.wechat-button{font-size:10px;padding-inline:6px}.profile-links a{font-size:11px}.site-nav .brand{font-size:12px}}
 /* ByteDance supplies a white wordmark in its official site header. */
 .org-logo-bytedance{background:#183e58;border-color:#183e58}
+.news-panel{padding:18px 22px}
+.news-panel h3{font-size:18px;margin:0 0 10px}
+.news-list li,.interest-list li{display:block;padding:9px 0;border-top:1px solid var(--line);line-height:1.45;font-size:14px}
+.news-list p{margin:2px 0 0}
+.news-list a{font-size:inherit}
+.interest-list{list-style:none;padding:0;margin:0}
+.interest-list li:last-child{padding-bottom:0}
+.paper-card{padding:12px;gap:20px}
+.paper-media{padding:10px;min-height:0}
+.paper-media img{height:clamp(140px,14vw,172px)}
+.paper-copy{padding:4px 8px 4px 0}
+.paper-meta,.paper-copy .eyebrow,.paper-copy h3,.authors,.paper-summary{margin-bottom:7px}
+.paper-copy h3{font-size:clamp(18px,1.8vw,21px);line-height:1.32}
+.authors,.paper-summary{line-height:1.5}
+.experience-card{padding:15px 18px}
+.org-logo{height:56px;margin-bottom:11px;padding:8px 12px}
+.experience-card h3{font-size:20px;margin-bottom:3px}
+.experience-card>p:not(.mini-label){margin-bottom:0}
+.experience-detail{min-height:0;margin-top:8px;padding-top:7px}
+#experience .section-heading{margin-bottom:14px}
+#experience h2.eyebrow,.contact h2.eyebrow{font-size:13px;letter-spacing:.12em;margin:0;line-height:1.4}
+.contact{padding:18px 22px;background:var(--surface)}
+.contact-methods{margin-top:10px}
+.contact .copy-status:empty{display:none}
+.profile-links{flex-wrap:wrap}
+.hero-content h2 .serif-accent{color:inherit}
+.brand-mark,footer .brand-mark{width:36px;height:36px}
+html[data-theme=dark] .brand-mark img{filter:none}
+footer .brand-mark{width:29px;height:29px}
+.profile-links a{flex:1 0 auto;gap:5px;white-space:nowrap}
+.interest-list li{display:flex;align-items:center;gap:12px;padding:7px 0;font-weight:600}
+.interest-icon{flex:none;width:32px;height:32px;display:grid;place-items:center;color:var(--accent);background:var(--accent-soft);border-radius:9px}
+.interest-icon svg{width:20px;height:20px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+@media(min-width:701px){
+  .paper-card{grid-template-columns:minmax(0,35%) minmax(0,1fr)}
+  .paper-card:nth-child(even of :not([hidden])){grid-template-columns:minmax(0,1fr) minmax(0,35%)}
+  .paper-card:nth-child(even of :not([hidden]))>.paper-media{grid-area:1/2}
+  .paper-card:nth-child(even of :not([hidden]))>.paper-copy{grid-area:1/1;padding-inline:8px 0}
+}
+@media(max-width:700px){.paper-card{gap:10px}.paper-copy{padding:0 4px 4px}.paper-media img{height:145px}.experience-card{padding:14px 16px}.news-panel{padding:16px 18px}.overview-grid{gap:12px}}

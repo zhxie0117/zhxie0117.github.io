@@ -48,6 +48,7 @@
 
   const buttons = [...document.querySelectorAll('[data-filter]')];
   const papers = [...document.querySelectorAll('[data-category]')];
+  const groups = [...document.querySelectorAll('.publication-group')];
   document.querySelector('.filter-bar').hidden = false;
   buttons.forEach(button => button.addEventListener('click', () => {
     buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
@@ -56,6 +57,7 @@
       paper.hidden = button.dataset.filter !== 'all' && paper.dataset.category !== button.dataset.filter;
       if (!paper.hidden) count++;
     });
+    groups.forEach(group => { group.hidden = !group.querySelector('article:not([hidden])'); });
     document.querySelector('#result-count').textContent = `${count} publication${count === 1 ? '' : 's'}`;
   }));
   // Highlight the section currently being read, and update the reading progress bar.
